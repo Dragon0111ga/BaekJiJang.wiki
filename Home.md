@@ -4,7 +4,7 @@ Welcome to the BaekJiJang wiki!
 1. [기획 의도](https://github.com/Dragon0111ga/BaekJiJang/wiki#%EA%B8%B0%ED%9A%8D-%EC%9D%98%EB%8F%84)
 1. [서비스 특징](https://github.com/Dragon0111ga/BaekJiJang/wiki#%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%8A%B9%EC%A7%95)
 1. [초기 기획서 및 교수님 피드백](https://github.com/Dragon0111ga/BaekJiJang/wiki/%EC%B4%88%EA%B8%B0-%EA%B8%B0%ED%9A%8D%EC%84%9C)
-1. 스토리 보드(플로우)
+1. [화면 설명](https://github.com/Dragon0111ga/BaekJiJang/wiki/%ED%99%94%EB%A9%B4-%EC%84%A4%EB%AA%85)
 
 ## 개요
 백지장은 이용자들 간의 투표로 선택을 도와주는 커뮤니티 중시형 마이크로 블로그이다. 사용자들은 본인들의 고민, 선택을 투표 형식의 글로 작성할 수 있고, 그 글은 실시간으로 갱신되는 선택 피드에 올라가 다른 사용자들이 투표하고 글에 대한 의견을 남길 수 있다. 이를 바탕으로 사용자는 본인의 선택에 도움을 받을 수 있다. 또한, 글을 쓰지 않더라도 다양한 무작위 선택 기능을 활용하여 즉석 선택 도움이 가능하다.
@@ -24,5 +24,5 @@ Welcome to the BaekJiJang wiki!
 이 서비스를 통해서 많은 사람이 선택에 대한 부담을 덜 수 있고 평소라면 못했을 결정을 해결함으로써 스트레스를 줄일 수 있다.
 남의 선택을 도와줌으로써 결정에 대한 연습이 되어 사용자는 혼자 결정하는 능력을 기를 수 있다. 내 결정 사안에 대해 다른 사람의 의견을 들어볼 수 있어 합리적인 선택을 하는데 도움이 된다.
 
-## 스토리 보드(플로우)
-스토리 보드(플로우)
+## 화면 설명
+[화면 설명](https://github.com/Dragon0111ga/BaekJiJang/wiki/%ED%99%94%EB%A9%B4-%EC%84%A4%EB%AA%85)
