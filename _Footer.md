@@ -1,0 +1,6 @@
+1. [개요](https://github.com/Dragon0111ga/BaekJiJang/wiki#%EA%B0%9C%EC%9A%94)
+1. [기획 의도](https://github.com/Dragon0111ga/BaekJiJang/wiki#%EA%B8%B0%ED%9A%8D-%EC%9D%98%EB%8F%84)
+1. [용어 정리](https://github.com/Dragon0111ga/BaekJiJang/wiki#%EC%9A%A9%EC%96%B4-%EC%A0%95%EB%A6%AC)
+1. [서비스 특징](https://github.com/Dragon0111ga/BaekJiJang/wiki#%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%8A%B9%EC%A7%95)
+1. [초기 기획서 및 교수님 피드백](https://github.com/Dragon0111ga/BaekJiJang/wiki/%EC%B4%88%EA%B8%B0-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+1. [화면 및 기능 설명](https://github.com/Dragon0111ga/BaekJiJang/wiki/%ED%99%94%EB%A9%B4-%EB%B0%8F-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)
