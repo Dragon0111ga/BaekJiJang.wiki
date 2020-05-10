@@ -2,6 +2,7 @@ Welcome to the BaekJiJang wiki!
 
 1. [개요](https://github.com/Dragon0111ga/BaekJiJang/wiki#%EA%B0%9C%EC%9A%94)
 1. [기획 의도](https://github.com/Dragon0111ga/BaekJiJang/wiki#%EA%B8%B0%ED%9A%8D-%EC%9D%98%EB%8F%84)
+1. 용어 정리
 1. [서비스 특징](https://github.com/Dragon0111ga/BaekJiJang/wiki#%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%8A%B9%EC%A7%95)
 1. [초기 기획서 및 교수님 피드백](https://github.com/Dragon0111ga/BaekJiJang/wiki/%EC%B4%88%EA%B8%B0-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 1. [화면 설명](https://github.com/Dragon0111ga/BaekJiJang/wiki/%ED%99%94%EB%A9%B4-%EC%84%A4%EB%AA%85)
@@ -11,6 +12,10 @@ Welcome to the BaekJiJang wiki!
 
 ## 기획 의도
 ‘결정장애’. 선택에 갈림길에서 한쪽을 고르지 못해 괴로워하는 심리를 뜻하는 말이다. 흔히 햄릿 증후군이라고도 불리는데, 사람들은 수많은 선택지 속에서 선택에 부담을 느껴 시간과 에너지를 많이 소모하게 된다. 이런 결정 느림보들을 위한 그 들의 부담을 조금이나마 덜어주는 서비스이다.
+
+## 용어 정리
+* **결정 도움 글**: 결정을 도움받기 위해 올린 글
+* **결정 도움**: 이 앱을 통해 결정에 도움을 받는 것
 
 ## 서비스 특징
 다른 앱들과 달리 무작위로 결정한 것이 아닌 다른 사용자들이 선택에 도움을 주고, 완전한 익명 커뮤니티이기 때문에 주변 지인들에게 차마 묻지 못한 결정들에 대한 조언을 구할 수 있다. 
