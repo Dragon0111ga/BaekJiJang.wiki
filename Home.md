@@ -31,3 +31,11 @@ Welcome to the BaekJiJang wiki!
 
 ## 화면 및 기능 설명
 [화면 및 기능 설명](https://github.com/Dragon0111ga/BaekJiJang/wiki/%ED%99%94%EB%A9%B4-%EB%B0%8F-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)
+
+## 포인트 제도
+활동의 동기부여를 포인트로 한다. 기준은 아래와 같다
+* 프로모션 투표  **+10**
+* 결정 도움  **+2**
+* 결정 도움 글을 작성 **-5**
+* _스토리로 결정 도움_ **+3**
+* 광고 시청 **+4**
